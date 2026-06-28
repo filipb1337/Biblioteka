@@ -1,0 +1,63 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+
+body {
+    background-color: #f5f7fb;
+}
+
+.navbar {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.library-header {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+}
+
+.library-header p {
+    opacity: 0.9;
+}
+
+.book-card {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.book-card .card-title {
+    font-weight: 700;
+}
+
+.book-meta {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.btn {
+    border-radius: 12px;
+}
+
+.search-box {
+    max-width: 500px;
+}
+
+.empty-state {
+    background: white;
+    border-radius: 18px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
